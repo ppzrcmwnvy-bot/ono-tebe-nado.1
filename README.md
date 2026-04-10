@@ -1,4 +1,4 @@
-https://github.com/ppzrcmwnvy-bot/ono-tebe-nado.1
+(https://github.com/ppzrcmwnvy-bot/ono-tebe-nado.1)
 
 # Яндекс Практикум, 1 спринт, проект "Оно тебе надо"
 
