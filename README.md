@@ -1,17 +1,4 @@
-(https://github.com/ppzrcmwnvy-bot/ono-tebe-nado.1)
+# ono-tebe-nado
 
-# Яндекс Практикум, 1 спринт, проект "Оно тебе надо"
-
-## Оглавление
-
-- [Макет](#макет)
-- [Благодарность](#благодарность)
-
-
-### Макет
-
-- Макет задания: [Figma](https://www.figma.com/file/j0GR1cSFoZbUnNWNvpDapI)
-
-## Благодарность
-
-Благодарю команду Яндекс Практикум за предоставление дизайна и уроков!)
+Ссылки:
+- Репозиторий проекта: https://github.com/ppzrcmwnvy-bot/ono-tebe-nado.1
